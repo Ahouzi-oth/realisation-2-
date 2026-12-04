@@ -3,8 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>CarBox.ma</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Piéce Auto Al Akhawayn.ma</title>
+    <link rel="stylesheet" href="/css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
@@ -30,8 +30,8 @@
 
         <nav class="nav">
 
-            <a class="navigation" href="index.html">Accueil</a>
-            <a class="navigation" href="">Pièce Auto</a>
+            <a class="navigation" href="index.php">Accueil</a>
+            <a class="navigation" href="piece-auto.php">Pièce Auto</a>
             <a class="navigation" href="">Ctégories</a>
             <a class="navigation" href="">contact</a>
 
@@ -77,7 +77,7 @@
 
         <h1 class="titre3"><strong>Produit populaires</strong></h1>
 
-        <a class="voir-tout" href="">voir tout<i class="fa-solid fa-arrow-right"></i></a>
+        <a class="voir-tout" href="piece-auto.php">voir tout<i class="fa-solid fa-arrow-right"></i></a>
     </div>
 
 
@@ -141,7 +141,7 @@
                     <a class="log" href="index.html"><img src="image/car box .png" alt="logo" style="width: 200px;"> </a>
                 </div>
                 <div>
-                    <p class="phrase-foot">© 2026 CARBOX. Tout droits réservés</p>
+                    <p class="phrase-foot">© 2026 Piéce Auto Al Akhawayn. Tout droits réservés</p>
                 </div>
             </div>
 
